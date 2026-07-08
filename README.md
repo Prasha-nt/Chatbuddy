@@ -8,7 +8,7 @@ This project demonstrates how to build an interactive chatbot that **remembers p
 
 ## 👩‍💻 Built By
 
-**Puja Yadav** – passionate developer and builder of this project.  
+**Prashant Gupta** – passionate developer and builder of this project.  
 
 ---
 
